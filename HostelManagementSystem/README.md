@@ -1,7 +1,7 @@
 # Hostel Management System — Mini Project
 
-**Student:** THANISH S  
-**USN:** 4AL24CS210  
+**Student:** H M Tharun  
+**USN:** 4AL24CS077  
 **Stack:** Java 17, Spring Boot 3.3.5, Spring Data JPA, MySQL, HTML5, Bootstrap 5, Vanilla JavaScript.
 
 ## 1. Requirements
